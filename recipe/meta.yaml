@@ -5,11 +5,11 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/p/pandas-openscm/pandas_openscm-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/p/pandas-openscm/pandas_openscm-{{ version }}.tar.gz
   sha256: 9831a6d9536348044ef210c005c8708ab345940f289f6db6688c71f67a998b93
 
 build:
-  number: 1
+  number: 2
 
 requirements:
   host:
